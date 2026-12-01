@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="https://vouchertools.in/VoucherTools-logo/icon-512.png" alt="VoucherTools logo" width="96" />
-</p>
+![VoucherTools logo](https://vouchertools.in/VoucherTools-logo/icon-512.png)
 
 <h1 align="center">VoucherTools</h1>
 
@@ -81,7 +79,7 @@ No. VoucherTools is an independent project. It isn't affiliated with or endorsed
 
 ## Legal
 
-- [Privacy Policy](PRIVACY.md): statements stay on your PC, usage counts you can turn off, opt-in bank samples, cookie-free analytics
+- [Privacy Policy](PRIVACY.md): Statements stay on your PC, basic usage info with a pseudonymous install ID, opt-in bank samples, cookie-free analytics
 - [Terms of Use](TERMS.md)
 - [Third-Party Notices](THIRD_PARTY_NOTICES): open-source licences of bundled libraries
 - [License](LICENSE): all rights reserved; the app source code is private
