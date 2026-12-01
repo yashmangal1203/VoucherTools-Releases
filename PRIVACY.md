@@ -12,7 +12,7 @@ VoucherTools runs locally on your Windows computer. Your bank statements, accoun
 
 If your bank is not supported yet, you get an explicit, separate option to send us a real statement so we can build and verify support for that bank. This is opt-in only: nothing is sent unless you choose this option yourself. A submitted statement is used only to build and verify support for that bank, is accessible only to the developer, and is never shared, sold, or published. It is deleted once that bank's support ships and is verified, or sooner if you ask. If the PDF is password-protected, the password is used only to open the file and is deleted along with it.
 
-## 3. Anonymous usage counts and Install ID, on by default with an option to turn off
+## 3. Anonymous usage counts and Install ID
 
 The app never collects your statements, transactions, amounts, account numbers, or ledger names. It sends only basic usage info: which bank and file format (PDF or Excel) was used, the app version, whether an import or Tally posting succeeded, and your Windows version, together with an install ID that stays the same on your computer across reinstalls. The ID is a one-way hash: it does not identify you, but it is not anonymous - it may be linked to your license key if you buy one.
 
