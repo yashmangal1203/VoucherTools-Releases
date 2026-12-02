@@ -84,7 +84,7 @@ No. VoucherTools is an independent project. It isn't affiliated with or endorsed
 - [Privacy Policy](PRIVACY.md): Statements stay on your PC, basic usage info with a pseudonymous install ID, opt-in bank samples, cookie-free analytics
 - [Terms of Use](TERMS.md)
 - [Third-Party Notices](THIRD_PARTY_NOTICES): open-source licences of bundled libraries
-- [License](LICENSE): all rights reserved; the app source code is private
+- [License](LICENSES.md): all rights reserved; the app source code is private
 
 Questions: **contact@vouchertools.in**
 
