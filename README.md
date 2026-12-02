@@ -1,4 +1,6 @@
-![VoucherTools logo](https://vouchertools.in/VoucherTools-logo/icon-512.png)
+<p align="center">
+  <img src="https://vouchertools.in/VoucherTools-logo/icon-512.png" alt="VoucherTools logo" width="96" />
+</p>
 
 <h1 align="center">VoucherTools</h1>
 
